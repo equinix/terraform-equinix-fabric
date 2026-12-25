@@ -1,4 +1,4 @@
-# Fabric Routing Aggregation SubModule
+# Fabric Route Aggregation SubModule
 
 The Fabric Route Aggregation Module will create a Route Aggregation Policy, add Route Aggregation Rules to it,
 and attach the Route Aggregation Policy to an existing Fabric Connection.
@@ -60,7 +60,7 @@ variable "route_aggregation_rules" {
 }
 
 variable "connection_id" {
-  description = "Id of the Fabric connection you want to attach the route filter policy to"
+  description = "Id of the Fabric connection you want to attach the route aggregation policy to"
   type        = string
 }
 ```
@@ -137,7 +137,7 @@ No modules.
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
-| <a name="input_connection_id"></a> [connection\_id](#input\_connection\_id) | Id of the Fabric connection you want to attach the route filter policy to | `string` | n/a | yes |
+| <a name="input_connection_id"></a> [connection\_id](#input\_connection\_id) | Id of the Fabric connection you want to attach the route aggregation policy to | `string` | n/a | yes |
 | <a name="input_route_aggregation_description"></a> [route\_aggregation\_description](#input\_route\_aggregation\_description) | Description of the route aggregation policy you're creating | `string` | `""` | no |
 | <a name="input_route_aggregation_name"></a> [route\_aggregation\_name](#input\_route\_aggregation\_name) | Name of the route aggregation policy that will be created in this module | `string` | n/a | yes |
 | <a name="input_route_aggregation_project_id"></a> [route\_aggregation\_project\_id](#input\_route\_aggregation\_project\_id) | Project id where the route aggregation policy will be created. Should match the project id of the connection you would like to attach the route aggregation policy to | `string` | n/a | yes |

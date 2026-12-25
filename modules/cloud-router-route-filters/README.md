@@ -1,4 +1,4 @@
-# Fabric Routing Protocols SubModule
+# Fabric Route Filters SubModule
 
 The Fabric Route Filters Module will create a Route Filter Policy, add Route Filter Rules to it,
 and attach the Route Filter Policy to an existing Fabric Connection.

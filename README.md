@@ -5,7 +5,7 @@
 [![Terraform version](https://img.shields.io/badge/terraform-%3E%3D1.5.4-623CE4.svg?style=flat-square&logo=terraform)](https://github.com/hashicorp/terraform)
 [![Terraform registry](https://img.shields.io/badge/terraform-registry-623CE4.svg?style=flat-square&logo=terraform)](https://registry.terraform.io/modules/equinix/fabric/equinix/latest)
 
-> This is a empty module that houses multiple submodules for Equinix Fabric Terraform usage. Please view the Submodules
+> This is an empty module that houses multiple submodules for Equinix Fabric Terraform usage. Please view the Submodules
 > and the Examples in this module's registry to view details on what they are and how to leverage them.
 
 ## Equinix Fabric Developer Documentation
@@ -16,7 +16,7 @@ and to learn how to procure your own Client_Id and Client_Secret follow the link
 
 ## Modules
 
-This repository consists in a collection of modules that will accelerate your adoption of Equinix Terraform for Fabric use cases.
+This repository consists of a collection of modules that will accelerate your adoption of Equinix Terraform for Fabric use cases.
 Each module is fully independent and it is dedicated to be used as its own module. They are placed here for organization of
 all of Fabric's use cases as well as efficient discovery and selection of the product offerings outside of the base Fabric
 Data Sources and Resources.
