@@ -28,6 +28,6 @@ variable "route_aggregation_rules" {
 }
 
 variable "connection_id" {
-  description = "Id of the Fabric connection you want to attach the route filter policy to"
+  description = "Id of the Fabric connection you want to attach the route aggregation policy to"
   type        = string
 }
